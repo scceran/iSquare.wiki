@@ -1,0 +1,2 @@
+This mini program contains code that will help you square-crop an image in code (no user interaction!) in swift. 
+You can also see 2 examples of resizing, one by using UIKit and the other one is simply by adjusting the frame size of the view and using "fill". 
